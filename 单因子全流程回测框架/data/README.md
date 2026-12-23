@@ -1,0 +1,13 @@
+# 数据目录
+
+把行情和原始因子放到一个目录里，再用 `python run_pipeline.py --data-dir 该目录` 运行。
+
+宽表第一列是日期，其余列是股票代码。行业文件用 `code,industry`、`date,code,industry` 或日期宽表；行业权重用 `industry,weight` 或日期宽表。
+
+`sample/` 是合成示例，不是真实行情。`alpha.csv` 是示例原始因子。正式研究时换成自己的数据目录。
+
+可选目录：
+
+- `fields/`：CNE5 基本面描述子，例如 `btop`、`etop`、`cetop`、`dtoa`
+- `cne5/`：按组合优化同一套规则预计算的 CNE5 风格暴露
+- `risk_cache/`：按交易日缓存的因子收益和特质收益。第 t 日因子收益由第 t-1 日收盘暴露按组合优化同一套截面回归得到。调仓日风险由这份缓存按 USE4 估计。收益归因直接读取这份缓存。

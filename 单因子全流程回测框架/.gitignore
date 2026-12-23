@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+output/
+data/cne5/
+data/risk_cache/
+data/fields/
+*.parquet
