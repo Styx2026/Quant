@@ -1,0 +1,6 @@
+指标,数值,说明
+原始RankIC,0.0843,与单因子检验一致
+残差RankIC,0.0465,对CNE5风格回归后的残差
+残差RankICIR,0.8532,增量检验口径，未按单因子检验的方式年化
+平均R方,0.2345,风格对球队硬币截面的解释比例
+基准因子,beta;momentum;size;earnings_yield;residual_volatility;book_to_price;leverage;liquidity;non_linear_size,CNE5风格
