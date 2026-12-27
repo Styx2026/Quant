@@ -45,7 +45,7 @@
 
 ![含分红基准与中证800价格指数净值对比](figures/含分红基准与中证800价格指数净值对比.png)
 
-## 主结果
+## 主结果（回测）
 
 主结果持仓 10 日，VWAP 调仓。净值从 2012-07-03 记到 2026-06-18，共 339 次调仓。
 
@@ -108,6 +108,12 @@
 
 图中基准净值取含分红的中证 800 基准，持仓期 5 日的曲线画到 2026-06-26。
 
+## 衰减
+
+校准窗口内，RankIC 半衰期为 9.17 个交易日。下图是滞后 k 日的 RankIC。逐日摘要见 [tables/衰减RankIC.csv](tables/衰减RankIC.csv)。
+
+![RankIC衰减](figures/RankIC衰减.png)
+
 ## 单因子检验
 
 单因子检验与 10 日 VWAP 主结果共用，来自持仓期 10 日 VWAP 全流程。IC 和 RankIC 按收盘到收盘的持有收益计算。IC 和 RankIC 为负，与“STR 越低越好”一致。ICIR 和 RankICIR 已年化，年化倍数为 \(\sqrt{252 / 10}\)。
@@ -128,13 +134,11 @@
 
 ![分层净值曲线](figures/分层净值曲线.png)
 
-逐年分层收益见 [tables/分层每年收益.csv](tables/分层每年收益.csv)。2012 年和 2026 年不是完整自然年。摘要见 [tables/单因子检验摘要.csv](tables/单因子检验摘要.csv)。
+逐年分层收益见 [tables/分层每年收益.csv](tables/分层每年收益.csv)（注：2012 年和 2026 年不是完整自然年），因子在多方和空方都有一定的排序能力。
 
-## 衰减
+![分层净值曲线](figures/分层净值曲线.png)
 
-校准窗口内，RankIC 半衰期为 9.17 个交易日。下图是滞后 k 日的 RankIC。逐日摘要见 [tables/衰减RankIC.csv](tables/衰减RankIC.csv)。
-
-![RankIC衰减](figures/RankIC衰减.png)
+摘要见 [tables/单因子检验摘要.csv](tables/单因子检验摘要.csv)。
 
 ## 增量信息
 
