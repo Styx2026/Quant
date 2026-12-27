@@ -8,7 +8,7 @@
 归因分解（主动收益）：
     超额收益 = 各风格因子贡献 + 市场/截距贡献 + 特质贡献 + 现金贡献 + 未解释残差
 
-用法见同目录 readme.txt。
+用法见同目录 README.md。
 """
 
 from __future__ import annotations

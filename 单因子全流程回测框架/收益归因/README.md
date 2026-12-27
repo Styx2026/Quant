@@ -14,7 +14,7 @@
 
 收益归因.py     尾盘调仓归因主程序
 收益归因_vwap.py  VWAP 调仓归因。每个交易日拆成上午和下午两段后，仍按日输出。
-readme.txt      本说明
+README.md       本说明
 data\           输入数据目录（运行 --demo 后会自动生成示例）
 output\         输出结果目录
 
